@@ -11,6 +11,7 @@ The goal is to demonstrate core data querying, filtering, aggregation, and relat
 * `README.md` — Project overview and covered SQL concepts
 * `queries/01_basic_queries.sql` — Fundamental queries and primary aggregations
 * `queries/02_intermediate_queries.sql` — Filtering, date and string functions, and grouped aggregations
+* `queries/03_joins_and_window_functions.sql` — Conditional logic, table joins, set operations, and window functions
 
 ## Covered Topics
 
