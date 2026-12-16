@@ -10,6 +10,7 @@ The goal is to demonstrate core data querying, filtering, aggregation, and relat
 ## Repository Structure
 * `README.md` — Project overview and covered SQL concepts
 * `queries/01_basic_queries.sql` — Fundamental queries and primary aggregations
+* `queries/02_intermediate_queries.sql` — Filtering, date and string functions, and grouped aggregations
 
 ## Covered Topics
 
@@ -18,3 +19,8 @@ The goal is to demonstrate core data querying, filtering, aggregation, and relat
 * Result sorting (`ORDER BY`)
 * Duplicate removal (`DISTINCT`)
 * Summary statistics and record counts (`COUNT`, `MIN`, `MAX`, `AVG`)
+
+### `02_intermediate_queries.sql` — Filtering, Functions & Grouped Aggregations
+* Date range and list/pattern filtering (`BETWEEN`, `IN`, `LIKE`, `IS NULL`)
+* String and date functions (`LEN`, `DATEDIFF`, `YEAR`, `GETDATE`)
+* Grouped aggregations and group filtering (`GROUP BY`, `HAVING`)
