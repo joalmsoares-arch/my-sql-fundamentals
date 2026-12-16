@@ -24,3 +24,9 @@ The goal is to demonstrate core data querying, filtering, aggregation, and relat
 * Date range and list/pattern filtering (`BETWEEN`, `IN`, `LIKE`, `IS NULL`)
 * String and date functions (`LEN`, `DATEDIFF`, `YEAR`, `GETDATE`)
 * Grouped aggregations and group filtering (`GROUP BY`, `HAVING`)
+
+### `03_joins_and_window_functions.sql` — Joins, Set Operations & Window Functions
+* Conditional classification (`CASE`) and exact age calculation (`DATEADD`, `DATEDIFF`)
+* Multi-table queries (`INNER JOIN`, `LEFT JOIN`)
+* String formatting (`CONCAT_WS`) and deduplicated set operations (`UNION`)
+* Analytical ranking within partitions (`DENSE_RANK() OVER (PARTITION BY ... ORDER BY ...)`)
